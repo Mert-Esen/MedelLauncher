@@ -11,8 +11,25 @@ Minecraft: Java Edition için Windows launcher'ı. Şu an **açık beta**.
 ## İndir
 Son sürüm: [Releases](../../releases) sayfasından `MedelLauncher-Beta-...-setup.exe` dosyasını indir.
 
-Windows "Bilgisayarınız korundu" derse **Ek bilgi** > **Yine de çalıştır**. Dosya henüz dijital imzalı değil.
-İndirdiğin dosyayı sürümdeki `SHA256SUMS.txt` ile doğrulayabilirsin.
+Kurulum dosyası henüz dijital imzalı değil. Çalıştırmadan önce aşağıdaki tarama sonucunu inceleyin ve dosyanın SHA-256 değerini doğrulayın.
+
+## v0.3.1 güvenlik taraması ve testler
+
+**20 Aralık 2026 · [VirusTotal raporu](https://www.virustotal.com/gui/file/7c8f52a41b43523a4cead51e159bfef795507fa51063753cff9823afb33744e1) · 1/64**
+
+Trapmine, `MedelLauncher-Beta-0.3.1-setup.exe` dosyasını `Suspicious.low.ml.score` olarak işaretledi. Diğer 63 motor tespit bildirmedi. Uyarının nedeni henüz doğrulanmadı. Tarama sonuçları zamanla değişebilir.
+
+[SHA-256 dosyasını indir](https://github.com/Mert-Esen/MedelLauncher/releases/download/v0.3.1/SHA256SUMS.txt) · [Sürüm notları](https://github.com/Mert-Esen/MedelLauncher/releases/tag/v0.3.1)
+
+| Sürüm kontrolleri | Kayıtlı sonuç |
+| --- | --- |
+| Microsoft Defender | Tehdit tespit edilmedi |
+| Rust | 663 başarılı, 0 başarısız, 3 atlandı |
+| Arayüz (Vitest) | 467/467 başarılı |
+| Yayın denetimi | 22/22 test başarılı |
+| Minecraft 1.21.4 | Vanilla, Fabric ve NeoForge üzerinde MC Hub açık ve kapalı olarak 6/6 senaryo başarılı |
+
+Oyun testleri ikinci bir bilgisayarda elle yapıldı ve geliştiricinin beyanıyla kaydedildi. Bu testler işlevselliği ölçer, dosyanın güvenli olduğunu garanti etmez.
 
 Bu depo yalnızca kurulum dosyalarını yayınlar; kaynak kod burada değildir.
 
