@@ -1,23 +1,24 @@
 # MedelLauncher
 
-Minecraft: Java Edition için Windows launcher'ı. Şu an **açık beta**.
+Windows için Minecraft: Java Edition launcher'ı. Açık beta.
 
-- Cam görünümlü, hareketli arayüz
-- 1.7.10 ve sonrası tüm sürümler; Vanilla, Fabric ve Quilt profilleri
-- Modrinth'ten mod, mod paketi, kaynak paketi, veri paketi ve shader arama ve kurma
-- Onar, tüm modları kapat, son çalışan düzene dön
-- Microsoft hesabıyla güvenli giriş; oyunu satın almış bir hesap gerekir
+## Özellikler
+- 1.7.10 ve sonrası için Vanilla, Fabric, Quilt ve NeoForge profilleri
+- Modrinth'ten mod, mod paketi, kaynak paketi, veri paketi ve shader kurulumu
+- 1.21.4 için MC Hub istemcisi (Vanilla, Fabric, NeoForge); profilden kapatılabilir
+- Oyunu açmadan 1.21.4 sunucularında AFK kalmak ve sohbet etmek için konsol
+- Profil onarma ve modları önceki hâline döndürme
+
+Microsoft hesabı ve satın alınmış Minecraft: Java Edition gerekir.
 
 ## İndir
-Son sürüm: [Releases](../../releases) sayfasından `MedelLauncher-Beta-...-setup.exe` dosyasını indir.
+[Son sürüm](../../releases/latest): `MedelLauncher-Beta-...-setup.exe`
 
-Kurulum dosyası henüz dijital imzalı değil. Çalıştırmadan önce aşağıdaki tarama sonucunu inceleyin ve dosyanın SHA-256 değerini doğrulayın.
+Kurulum dosyası henüz dijital imzalı değil, Windows uyarı verebilir. SHA-256 dosyası aşağıda.
 
-## v0.3.1 güvenlik taraması ve testler
+İletişim: medel.studio.dev@gmail.com
 
-**20 Aralık 2026 · [VirusTotal raporu](https://www.virustotal.com/gui/file/7c8f52a41b43523a4cead51e159bfef795507fa51063753cff9823afb33744e1) · 1/64**
-
-Trapmine, `MedelLauncher-Beta-0.3.1-setup.exe` dosyasını `Suspicious.low.ml.score` olarak işaretledi. Diğer 63 motor tespit bildirmedi. Uyarının nedeni henüz doğrulanmadı. Tarama sonuçları zamanla değişebilir.
+## v0.3.1 testleri
 
 [SHA-256 dosyasını indir](https://github.com/Mert-Esen/MedelLauncher/releases/download/v0.3.1/SHA256SUMS.txt) · [Sürüm notları](https://github.com/Mert-Esen/MedelLauncher/releases/tag/v0.3.1)
 
