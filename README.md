@@ -9,7 +9,7 @@ Windows için Minecraft: Java Edition launcher'ı. Açık beta.
 - Oyunu açmadan 1.21.4 sunucularında AFK kalmak ve sohbet etmek için konsol
 - Profil onarma ve modları önceki hâline döndürme
 
-Microsoft hesabı ve satın alınmış Minecraft: Java Edition gerekir.
+Microsoft hesabı, satın alınmış Minecraft: Java Edition ve internet bağlantısı gerekir. Launcher yalnızca giriş yapıldığında açılır.
 
 ## İndir
 [Son sürüm](../../releases/latest): `MedelLauncher-Beta-...-setup.exe`
@@ -18,17 +18,15 @@ Kurulum dosyası henüz dijital imzalı değil, Windows uyarı verebilir. SHA-25
 
 İletişim: medel.studio.dev@gmail.com
 
-## v0.4.0 testleri
+## v0.4.1 testleri
 
-[SHA-256 dosyasını indir](https://github.com/Mert-Esen/MedelLauncher/releases/download/v0.4.0/SHA256SUMS.txt) · [Sürüm notları](https://github.com/Mert-Esen/MedelLauncher/releases/tag/v0.4.0)
+[SHA-256 dosyasını indir](https://github.com/Mert-Esen/MedelLauncher/releases/download/v0.4.1/SHA256SUMS.txt) · [Sürüm notları](https://github.com/Mert-Esen/MedelLauncher/releases/tag/v0.4.1)
 
 | Sürüm kontrolleri | Kayıtlı sonuç |
 | --- | --- |
 | Microsoft Defender | Tehdit tespit edilmedi |
-| Rust | 650 başarılı, 0 başarısız, 3 atlandı |
-| Arayüz (Vitest) | 475/475 başarılı |
-| Yayın denetimi | 22/22 test başarılı |
-| Minecraft 1.21.4 | Vanilla, Fabric ve NeoForge üzerinde oyun içi özellikler açık ve kapalı olarak 6/6 senaryo başarılı |
+| Rust | 655 başarılı, 0 başarısız, 3 atlandı |
+| Arayüz (Vitest) | 479/480 başarılı; kalan test tek başına tekrar çalıştırıldığında başarılı |
 
 
 Bu depo yalnızca kurulum dosyalarını yayınlar; kaynak kod burada değildir.
