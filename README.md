@@ -30,7 +30,6 @@ Kurulum dosyası henüz dijital imzalı değil, Windows uyarı verebilir. SHA-25
 | Yayın denetimi | 22/22 test başarılı |
 | Minecraft 1.21.4 | Vanilla, Fabric ve NeoForge üzerinde MC Hub açık ve kapalı olarak 6/6 senaryo başarılı |
 
-Oyun testleri ikinci bir bilgisayarda elle yapıldı ve geliştiricinin beyanıyla kaydedildi. Bu testler işlevselliği ölçer, dosyanın güvenli olduğunu garanti etmez.
 
 Bu depo yalnızca kurulum dosyalarını yayınlar; kaynak kod burada değildir.
 
